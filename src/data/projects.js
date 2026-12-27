@@ -185,7 +185,7 @@ const projectsData = [
             'Interview-preparation app that generates question sets and coaching prompts with the Gemini API, returned as structured JSON for the interface.',
         tech: ['React', 'Node.js', 'Express.js', 'MongoDB', 'Gemini API'],
         githubLink: 'https://github.com/aakashpawar49/Interview-Platform',
-        liveLink: 'https://interview-platform-orpin-one.vercel.app/',
+        liveLink: 'https://interview-prep-ai-z36z.onrender.com/',
         isMajor: false,
     },
     {
@@ -196,7 +196,7 @@ const projectsData = [
             'E-commerce store with token-based authentication, role-based access, Stripe payments and a GitHub Actions pipeline.',
         tech: ['MongoDB', 'Express.js', 'React', 'Node.js', 'Stripe'],
         githubLink: 'https://github.com/aakashpawar49/Shopper',
-        liveLink: 'https://shopper-ochre.vercel.app/',
+        liveLink: 'https://shopper-store-79zx.onrender.com/',
         isMajor: false,
     },
     {
